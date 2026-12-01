@@ -21,4 +21,4 @@ One principle candidate was separately evaluated against `docs/principles/agent-
 
 ## Publication
 
-PR [#205](https://github.com/chasebridgible/foundation/pull/205) is labeled `codex` and `codex-automation`. The automated-worker-notifications GitHub App notified `@chasebridgible`; merge awaits the protected required check.
+PR [#205](https://github.com/chasebridgible/foundation/pull/205) is labeled `codex` and `codex-automation`. The automated-worker-notifications GitHub App notified `@chasebridgible`. GitHub has not dispatched the required `Specs` pull-request workflow after repeated checks, so the PR remains open and must not be merged until that check appears and passes.
