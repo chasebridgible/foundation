@@ -21,4 +21,4 @@ One principle candidate was separately evaluated against `docs/principles/agent-
 
 ## Publication
 
-This checkpoint awaits commit, pull-request creation, required checks, routine merge, and the GitHub App owner notification.
+PR [#205](https://github.com/chasebridgible/foundation/pull/205) is labeled `codex` and `codex-automation`. The automated-worker-notifications GitHub App notified `@chasebridgible`; merge awaits the protected required check.
