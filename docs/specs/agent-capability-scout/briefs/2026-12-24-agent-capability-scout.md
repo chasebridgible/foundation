@@ -12,4 +12,4 @@ The candidate was rejected as non-additive: AI Evals Principles already call for
 
 ## Source coverage and closeout
 
-OpenAI and Anthropic indexes and one Anthropic release were inspected; neither yielded another sufficiently investigated durable finding in this bounded pass. Addy Osmani's index was unchanged. Git fetch failed because github.com DNS resolution was unavailable in the shell; publication and GitHub App notification are blocked pending network access. Resume from this branch, verify fresh main, publish via PR and checks, then notify the owner.
+OpenAI and Anthropic indexes and one Anthropic release were inspected; neither yielded another sufficiently investigated durable finding in this bounded pass. Addy Osmani's index was unchanged. Git fetch succeeded with network permission and the branch was rebased onto refreshed main. The scout check passed; local spec:check reports a stale registry. Publish a PR, notify the owner, and merge only if required checks pass.
