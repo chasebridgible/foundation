@@ -13,3 +13,5 @@ The candidate was rejected as non-additive after reviewing Agent Principles on d
 ## Coverage and blocker
 
 OpenAI and Anthropic indexes and relevant releases were inspected without another sufficiently developed finding. Addy's personal blog index was unchanged. Git fetch could not resolve github.com in the sandbox; the escalated fetch request timed out in automatic approval review. This clean branch starts from the last run's final commit, whose tree was merged, but current main freshness remains unverified. Publish and notification require a working authorized network path.
+
+Publication continued through the GitHub connector: [PR #220](https://github.com/chasebridgible/foundation/pull/220). The preferred GitHub App notifier failed to fetch; a fallback PR comment mentioned the owner. The initial PR head passed the Specs workflow; the receipt commit must pass required checks before merge.
