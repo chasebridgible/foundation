@@ -12,4 +12,4 @@ Rejected as non-additive: AI Evals Principles already requires deterministic che
 
 ## Coverage and publication
 
-OpenAI and Anthropic visible recent items had no newly identified material change; Addy's personal blog remained unchanged. Google SQL optimization had already been assessed in the December 30 local checkpoint. GitHub DNS blocked fetch; publication and notification remain blocked until an authorized working path is available.
+OpenAI and Anthropic visible recent items had no newly identified material change; Addy's personal blog remained unchanged. Google SQL optimization had already been assessed in the December 30 local checkpoint. PR #222 is open. The preferred GitHub App notifier failed to fetch; an owner-mention fallback comment was sent. Required CI is needed before merge.
